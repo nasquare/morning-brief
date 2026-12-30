@@ -1,13 +1,134 @@
 {
-  "generated_at": "2026-12-29T04:27:38.976211+00:00",
-  "generated_at_label": "Tue 29 Dec, 12:27 PM SGT",
-  "total_stories": 65,
+  "generated_at": "2026-12-30T03:05:34.407372+00:00",
+  "generated_at_label": "Wed 30 Dec, 11:05 AM SGT",
+  "total_stories": 86,
   "categories": [
     {
       "name": "Crypto & Web3",
       "items": [
         {
-          "id": "s9",
+          "id": "s20",
+          "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
+          "url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
+          "source": "Decrypt",
+          "date": "2026-12-28T18:56:30+00:00",
+          "summary": "Claude Desktop could count keystrokes and mouse movements and check whether your antivirus was running. Anthropic says it switched off the “experiment” after developers uncovered the hidden Windows device checks.",
+          "also_in": [],
+          "n_sources": 2,
+          "_score": 1
+        },
+        {
+          "id": "s16",
+          "title": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
+          "url": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
+          "source": "Decrypt",
+          "date": "2026-12-29T20:34:57+00:00",
+          "summary": "Google confirmed a hacker stole code from two Gemini models over Christmas but hasn't disclosed whether the attacker also obtained the weights that could allow someone to recreate them independently.",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 1
+        },
+        {
+          "id": "s18",
+          "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
+          "url": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
+          "source": "Decrypt",
+          "date": "2026-12-29T19:16:03+00:00",
+          "summary": "Under Kazakhstan's new \"strategic mining\" program, investors who build unsubsidized data centers hand 10% of the Bitcoin they mine to the state—deepening the country's year-long push to build a national crypto reserve.",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 5
+        },
+        {
+          "id": "s21",
+          "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
+          "url": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
+          "source": "Decrypt",
+          "date": "2026-12-29T16:34:37+00:00",
+          "summary": "Having hit its self-imposed 5% cap on Ethereum's supply, the Tom Lee-led treasury company ended a 76-week buying streak—pivoting to share buybacks and staking yield.",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 8
+        },
+        {
+          "id": "s2",
+          "title": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
+          "url": "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve",
+          "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+          "date": "2026-12-29T12:58:52+00:00",
+          "summary": "(no preview available)",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 6
+        },
+        {
+          "id": "s22",
+          "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
+          "url": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change",
+          "source": "Decrypt",
+          "date": "2026-12-29T12:01:46+00:00",
+          "summary": "Stablecoin rules took shape and regulators stepped in, but crypto's market structure bill stalled in the Senate before the midterms.",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 5
+        },
+        {
+          "id": "s23",
+          "title": "Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups",
+          "url": "https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
+          "source": "Decrypt",
+          "date": "2026-12-29T12:01:04+00:00",
+          "summary": "Lazarus Group and TraderTraitor are names for the North Korean hackers behind crypto's biggest thefts. Here's who they are and how they work.",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 1
+        },
+        {
+          "id": "s3",
+          "title": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
+          "url": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
+          "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+          "date": "2026-12-29T11:15:28+00:00",
+          "summary": "(no preview available)",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 6
+        },
+        {
+          "id": "s4",
+          "title": "Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins",
+          "url": "https://www.coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins",
+          "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+          "date": "2026-12-29T07:05:23+00:00",
+          "summary": "(no preview available)",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 3
+        },
+        {
+          "id": "s6",
+          "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
+          "url": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
+          "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+          "date": "2026-12-29T05:10:02+00:00",
+          "summary": "(no preview available)",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 6
+        },
+        {
+          "id": "s7",
+          "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
+          "url": "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft",
+          "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+          "date": "2026-12-29T04:52:00+00:00",
+          "summary": "(no preview available)",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 6
+        },
+        {
+          "id": "s24",
           "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
           "url": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
           "source": "Decrypt",
@@ -18,7 +139,7 @@
           "_score": 1
         },
         {
-          "id": "s0",
+          "id": "s8",
           "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
           "url": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
           "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
@@ -29,18 +150,7 @@
           "_score": 6
         },
         {
-          "id": "s11",
-          "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
-          "url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
-          "source": "Decrypt",
-          "date": "2026-12-28T18:56:30+00:00",
-          "summary": "Claude Desktop could count keystrokes and mouse movements and check whether your antivirus was running. Anthropic says it switched off the “experiment” after developers uncovered the hidden Windows device checks.",
-          "also_in": [],
-          "n_sources": 1,
-          "_score": 1
-        },
-        {
-          "id": "s12",
+          "id": "s26",
           "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
           "url": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
           "source": "Decrypt",
@@ -51,7 +161,7 @@
           "_score": 4
         },
         {
-          "id": "s13",
+          "id": "s27",
           "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
           "url": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
           "source": "Decrypt",
@@ -62,7 +172,7 @@
           "_score": 9
         },
         {
-          "id": "s14",
+          "id": "s28",
           "title": "Michael Saylor’s Strategy Raises $300 Million, Buys Zero Bitcoin",
           "url": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin",
           "source": "Decrypt",
@@ -73,7 +183,7 @@
           "_score": 4
         },
         {
-          "id": "s15",
+          "id": "s29",
           "title": "The Year in Quantum Computing 2026: Forcing Crypto's Hand",
           "url": "https://decrypt.co/385036/the-year-in-quantum-computing-2026-forcing-cryptos-hand",
           "source": "Decrypt",
@@ -84,7 +194,7 @@
           "_score": 5
         },
         {
-          "id": "s16",
+          "id": "s30",
           "title": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
           "url": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks",
           "source": "Decrypt",
@@ -95,7 +205,7 @@
           "_score": 4
         },
         {
-          "id": "s1",
+          "id": "s9",
           "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
           "url": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns",
           "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
@@ -106,18 +216,7 @@
           "_score": 3
         },
         {
-          "id": "s52",
-          "title": "Atlas of Twenty-First Century Houses",
-          "url": "https://www.archdaily.com/1190962/atlas-of-twenty-first-century-houses",
-          "source": "ArchDaily Global",
-          "date": "2026-12-28T09:10:00+00:00",
-          "summary": "A fully illustrated exploration of the world’s most extraordinary contemporary homes, featuring the work of Tadao Ando, John Pawson, Kazuyo Sejima, Zaha Hadid, and other iconic architects alongside exciting emerging names Atlas of Twenty-First Century Houses is a landmark survey of contemporary residential…",
-          "also_in": [],
-          "n_sources": 1,
-          "_score": 2
-        },
-        {
-          "id": "s2",
+          "id": "s10",
           "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
           "url": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
           "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
@@ -128,7 +227,7 @@
           "_score": 3
         },
         {
-          "id": "s3",
+          "id": "s11",
           "title": "U.S. launches military strike on Cuba. Bitcoin and gold drop",
           "url": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
           "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
@@ -139,7 +238,7 @@
           "_score": 3
         },
         {
-          "id": "s4",
+          "id": "s12",
           "title": "Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought",
           "url": "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought",
           "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
@@ -150,7 +249,7 @@
           "_score": 3
         },
         {
-          "id": "s6",
+          "id": "s14",
           "title": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
           "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch",
           "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
@@ -159,39 +258,6 @@
           "also_in": [],
           "n_sources": 1,
           "_score": 3
-        },
-        {
-          "id": "s7",
-          "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
-          "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
-          "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-          "date": "2026-12-28T04:04:25+00:00",
-          "summary": "(no preview available)",
-          "also_in": [],
-          "n_sources": 1,
-          "_score": 3
-        },
-        {
-          "id": "s8",
-          "title": "How to talk to journalists: State of Crypto",
-          "url": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto",
-          "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-          "date": "2026-12-27T19:30:00+00:00",
-          "summary": "(no preview available)",
-          "also_in": [],
-          "n_sources": 1,
-          "_score": 3
-        },
-        {
-          "id": "s41",
-          "title": "Weetap bank card clips together to make spending a shared experience",
-          "url": "https://www.dezeen.com/2026/12/27/weetap-bank-card-filament/",
-          "source": "Dezeen",
-          "date": "2026-12-27T06:00:00+00:00",
-          "summary": "Scottish design studio Filament has created a split bank card that only works when both parts are connected, encouraging multigenerational families to spend time and money together. The post Weetap bank card clips together to make spending a shared experience appeared first on Dezeen .",
-          "also_in": [],
-          "n_sources": 1,
-          "_score": 5
         }
       ]
     },
@@ -199,7 +265,141 @@
       "name": "Art & Curation",
       "items": [
         {
-          "id": "s10",
+          "id": "s61",
+          "title": "The Best Architectural Drawings of 2026",
+          "url": "https://www.archdaily.com/1190741/the-best-architectural-drawings-of-2026",
+          "source": "ArchDaily Global",
+          "date": "2026-12-29T04:00:00+00:00",
+          "summary": "As another year draws to a close, ArchDaily's team of curators is pleased to present a curated collection of the best architectural drawings published throughout 2026, recognizing their essential role in shaping how we understand and navigate architectural projects.",
+          "also_in": [
+            "Dezeen"
+          ],
+          "n_sources": 2,
+          "_score": 1
+        },
+        {
+          "id": "s56",
+          "title": "Baird Architects creates \"uplifting work spaces\" at artist campus in Maine",
+          "url": "https://www.dezeen.com/2026/12/29/baird-architects-ellis-beauregard-foundation-maine/",
+          "source": "Dezeen",
+          "date": "2026-12-29T18:00:00+00:00",
+          "summary": "Green roofs and large skylights are featured at the net-zero campus for the Ellis-Beauregard Foundation, which US studio Baird Architects designed to generate more energy than it needs. The post Baird Architects creates \"uplifting work spaces\" at artist campus in Maine appeared first on Dezeen .",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 8
+        },
+        {
+          "id": "s45",
+          "title": "An Unexpected 'GTA 6' Character Can't Seem To Stay Out Of The Headlines",
+          "url": "https://www.polygon.com/gta-6-boobie-mike-forbs-actor-threats-george-anthony-richardson-lawsuit/",
+          "source": "Polygon.com",
+          "date": "2026-12-29T17:12:31+00:00",
+          "summary": "GTA 6's Boobie has attracted fan backlash and is now at the heart of a lawsuit between a voice actor and Rockstar Games",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 1
+        },
+        {
+          "id": "s50",
+          "title": "My favourite moment of the year was the worst part of GTA 6",
+          "url": "https://www.eurogamer.net/gta-6-best-of-2026",
+          "source": "Eurogamer.net Latest Articles Feed",
+          "date": "2026-12-29T10:00:00+00:00",
+          "summary": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Chris defends an aftergame that made him wonderfully miserable. Read more",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 3
+        },
+        {
+          "id": "s68",
+          "title": "Erika and Willi’s Barn / Piertzovanis Toews",
+          "url": "https://www.archdaily.com/1021942/erika-and-willis-barn-piertzovanis-toews",
+          "source": "ArchDaily Global",
+          "date": "2026-12-29T10:00:00+00:00",
+          "summary": "Almost four years ago, we started an experiment. Erika and Willi had bought a barn, willing to carry out a major alteration by themselves. The financial means for the conversion were limited, as were the owner's craft skills. A sensitivity for architectural issues could not be assumed.",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 1
+        },
+        {
+          "id": "s31",
+          "title": "How Leonard Lauder Coined the Term ‘Lipstick Effect’",
+          "url": "https://news.artnet.com/art-world/art-bites-lauder-lipstick-effect-2802859",
+          "source": "Artnet News",
+          "date": "2026-12-29T07:00:57+00:00",
+          "summary": "When the economy shrinks and times get tough, people seek out small, affordable luxury items like lipstick, the collector found. The post How Leonard Lauder Coined the Term ‘Lipstick Effect’ appeared first on Artnet News .",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 2
+        },
+        {
+          "id": "s32",
+          "title": "The Stars Align: Our Favorite Celebrity Art Encounters of 2026",
+          "url": "https://news.artnet.com/art-world/celebrities-art-interviews-2026-2829367",
+          "source": "Artnet News",
+          "date": "2026-12-29T07:00:27+00:00",
+          "summary": "From Jack White to Lucy Liu—here are the stars we caught up with in 2026. The post The Stars Align: Our Favorite Celebrity Art Encounters of 2026 appeared first on Artnet News .",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 5
+        },
+        {
+          "id": "s33",
+          "title": "15 Museum Shows and Biennials to See in Asia in 2027",
+          "url": "https://news.artnet.com/art-world/art-museum-shows-in-asia-2027-2850624",
+          "source": "Artnet News",
+          "date": "2026-12-29T07:00:11+00:00",
+          "summary": "Two of them you can actually see right now. The post 15 Museum Shows and Biennials to See in Asia in 2027 appeared first on Artnet News .",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 5
+        },
+        {
+          "id": "s72",
+          "title": "Schmidt Hammer Lassen to Transform Former Department Store Site Into New Urban Quarter in Bremen",
+          "url": "https://www.archdaily.com/1191052/schmidt-hammer-lassen-to-transform-former-department-store-site-into-new-urban-quarter-in-bremen",
+          "source": "ArchDaily Global",
+          "date": "2026-12-29T06:30:00+00:00",
+          "summary": "Danish architecture practice Schmidt Hammer Lassen , together with landscape architecture and urban design studio TOPOTEK 1 and engineering consultancy Werner Sobek , has won first prize in the competition to redevelop the former Horten department store site at Hanseatenhof in Bremen , Germany .",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 10
+        },
+        {
+          "id": "s74",
+          "title": "2027 Color Palettes for Architecture Point to Earthy Greens and Muted Pinks",
+          "url": "https://www.archdaily.com/1191046/2027-color-trends-for-architecture-point-to-earthy-greens-and-muted-pinks",
+          "source": "ArchDaily Global",
+          "date": "2026-12-29T05:30:00+00:00",
+          "summary": "Alongside the Pantone Color Institute's annual announcement , major paint companies have shared their views on the color trends for 2027.",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 6
+        },
+        {
+          "id": "s76",
+          "title": "Soil & Sea / Spaces by Manah",
+          "url": "https://www.archdaily.com/1190799/soil-and-sea-spaces-by-manah",
+          "source": "ArchDaily Global",
+          "date": "2026-12-29T02:00:00+00:00",
+          "summary": "Nestled within a lush, tree-lined parcel of land, the Soil & Sea offers an alternative to the everyday urban setting of The Learning Community at Quest. The site is located 160 m from the shoreline on a 4330 sq.m. plot in Chennai .",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 1
+        },
+        {
+          "id": "s77",
+          "title": "Task Eternal — A Museum Within a Museum / OPEN Architecture",
+          "url": "https://www.archdaily.com/1190900/task-eternal-a-museum-within-a-museum-open-architecture",
+          "source": "ArchDaily Global",
+          "date": "2026-12-29T00:00:00+00:00",
+          "summary": "Within Powerhouse Parramatta's largest exhibition hall, OPEN Architecture has created Task Eternal, a multilevel museum within a museum, transforming an 18-metre-high space with a 2,200-square-metre footprint into an immersive architectural world.",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 8
+        },
+        {
+          "id": "s25",
           "title": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules",
           "url": "https://decrypt.co/385708/china-ai-law-safety-liability-rules",
           "source": "Decrypt",
@@ -210,18 +410,18 @@
           "_score": 1
         },
         {
-          "id": "s26",
-          "title": "Mixtape's Soundtrack Is Licensed in Perpetuity, and Artists Licensed Songs 'for Pennies'",
-          "url": "https://www.polygon.com/mixtape-licensing-johnny-galvatron-interview/",
-          "source": "Polygon.com",
-          "date": "2026-12-28T19:00:21+00:00",
-          "summary": "Mixtape director Johnny Galvatron explains the \"generous\" licensing deals that made the hit indie possible.",
+          "id": "s34",
+          "title": "The 5 Roy Lichtenstein Paintings That Define His Market",
+          "url": "https://news.artnet.com/market/top-lots-roy-lichtenstein-2693524",
+          "source": "Artnet News",
+          "date": "2026-12-28T20:00:26+00:00",
+          "summary": "Upcoming shows in New York and Basel could help fuel the market for the beloved Pop artist. The post The 5 Roy Lichtenstein Paintings That Define His Market appeared first on Artnet News .",
           "also_in": [],
           "n_sources": 1,
-          "_score": 6
+          "_score": 7
         },
         {
-          "id": "s45",
+          "id": "s81",
           "title": "Coleja House / António Cruz Lopes",
           "url": "https://www.archdaily.com/1190734/coleja-house-antonio-cruz-lopes",
           "source": "ArchDaily Global",
@@ -232,7 +432,18 @@
           "_score": 1
         },
         {
-          "id": "s31",
+          "id": "s35",
+          "title": "The Jenny Saville Painting That Was Censored by U.K. Supermarkets",
+          "url": "https://news.artnet.com/art-world/art-bites-jenny-saville-manic-street-preachers-2802596",
+          "source": "Artnet News",
+          "date": "2026-12-28T12:00:28+00:00",
+          "summary": "When Manic Street Preachers chose the painting for their 2009 album, retailers worried it would be too graphic for their customers. The post The Jenny Saville Painting That Was Censored by U.K. Supermarkets appeared first on Artnet News .",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 6
+        },
+        {
+          "id": "s53",
           "title": "Kingdom Hearts 4 will finish development and launch in 2027, says co-director",
           "url": "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue",
           "source": "Eurogamer.net Latest Articles Feed",
@@ -243,7 +454,7 @@
           "_score": 4
         },
         {
-          "id": "s47",
+          "id": "s83",
           "title": "Stalk Tree-hugger Bar / RAD+ar (Research Artistic Design + architecture)",
           "url": "https://www.archdaily.com/1009052/stalk-tree-hugger-bar-rad-plus-ar-research-artistic-design-plus-architecture",
           "source": "ArchDaily Global",
@@ -254,59 +465,15 @@
           "_score": 8
         },
         {
-          "id": "s55",
-          "title": "Office in Nishikujo / ALIANA ARCHITECTS",
-          "url": "https://www.archdaily.com/1190597/office-in-nishikujo-aliana-architects",
-          "source": "ArchDaily Global",
-          "date": "2026-12-28T07:00:00+00:00",
-          "summary": "This project involves the creation of a new office for a home-visit nursing company. The site is located in a residential area, set apart from the bustling neighborhood near Nishikujo Station—a place otherwise dense with restaurants—and situated within a zone dotted with small factories and warehouses.",
-          "also_in": [],
-          "n_sources": 1,
-          "_score": 1
-        },
-        {
-          "id": "s56",
-          "title": "\"Overshot: The Art of Paying Attention\" Explores Open-Source Software as Disaster-Response Infrastructure in Southeast Asia",
-          "url": "https://www.archdaily.com/1190943/overshot-the-art-of-paying-attention-explores-open-source-software-as-disaster-response-infrastructure-in-southeast-asia",
-          "source": "ArchDaily Global",
-          "date": "2026-12-28T06:30:00+00:00",
-          "summary": "Created for the third edition of the Sharjah Architecture Triennial (SAT03) , Overshot: The Art of Paying Attention is a documentary by architect, climate activist, and director of Disaster Map Foundation (Yayasan Peta Bencana) Nashin Mahtani that explores how communities across Southeast Asia are developing…",
+          "id": "s36",
+          "title": "In Memoriam: Art World Figures We Lost in 2026",
+          "url": "https://news.artnet.com/art-world/art-world-obituaries-2026-2850726",
+          "source": "Artnet News",
+          "date": "2026-12-28T07:12:54+00:00",
+          "summary": "Remembering Yayoi Kusama, David Hockney, Betye Saar, Lucien Smith, Pat Steir, and more luminaries we lost this year. The post In Memoriam: Art World Figures We Lost in 2026 appeared first on Artnet News .",
           "also_in": [],
           "n_sources": 1,
           "_score": 5
-        },
-        {
-          "id": "s58",
-          "title": "Obermeyer's Solar-Powered DEWA Headquarters in Dubai Through the Lens of Ahmad Alnaji",
-          "url": "https://www.archdaily.com/1190904/obermeyers-solar-powered-dewa-headquarters-in-dubai-through-the-lens-of-ahmad-alnaji",
-          "source": "ArchDaily Global",
-          "date": "2026-12-28T05:30:00+00:00",
-          "summary": "Local photographer Ahmad Alnaji has documented the headquarters of the Dubai Electricity and Water Authority (DEWA) in Al Jadaf, Dubai. Also known as the Al Shera'a Building, taking its name from the Arabic word for \"sail,\" the project was completed and inaugurated in May 2026.",
-          "also_in": [],
-          "n_sources": 1,
-          "_score": 7
-        },
-        {
-          "id": "s59",
-          "title": "Cities by Decree: From Astana to Alatau, Inventing Kazakhstan's Future",
-          "url": "https://www.archdaily.com/1190527/cities-by-decree-from-astana-to-alatau-inventing-kazakhstans-future",
-          "source": "ArchDaily Global",
-          "date": "2026-12-28T04:00:00+00:00",
-          "summary": "How long does it take to create a city ? Centuries, decades, or simply the time it takes to sign a presidential decree? In January 2024, Kazakhstan officially established a new city: Alatau .",
-          "also_in": [],
-          "n_sources": 1,
-          "_score": 1
-        },
-        {
-          "id": "s60",
-          "title": "Bon-er-Bari - A Forest Retreat / Vitti Sthapati Brindo Ltd, Ehsan Khan",
-          "url": "https://www.archdaily.com/1190719/bon-er-bari-a-forest-retreat-vitti-sthapati-brindo-ltd-ehsan-khan",
-          "source": "ArchDaily Global",
-          "date": "2026-12-28T03:00:00+00:00",
-          "summary": "In the Bengali homestead, life has traditionally unfolded around the uthan, a shared courtyard where generations meet and the changing seasons become part of everyday life. At Bon-er-Bari, this familiar space takes a circular form, gathering the rooms of the house around it beneath a single extended roof.",
-          "also_in": [],
-          "n_sources": 1,
-          "_score": 1
         }
       ]
     },
@@ -314,29 +481,51 @@
       "name": "Gaming & Esports",
       "items": [
         {
-          "id": "s19",
-          "title": "D&D’s 2026 Releases Review: The Promise and Problems of 5.5e’s New Era",
-          "url": "https://www.polygon.com/dnd-dungeons-dragons-2026-releases-review-new-era/",
+          "id": "s39",
+          "title": "Tom Holland's Blockbuster Video Game Adaptation Is About to Be Pulled From Streaming",
+          "url": "https://www.polygon.com/uncharted-movie-leaving-hulu-january-2027/",
           "source": "Polygon.com",
-          "date": "2026-12-29T04:00:20+00:00",
-          "summary": "2026 was a turning point for D&D's 5.5 edition, with a new release model and books highlighting both the game's strengths and issues.",
+          "date": "2026-12-29T20:06:31+00:00",
+          "summary": "Tom Holland's Uncharted movie is leaving Hulu soon, so here's what to know before it goes and where you can rent the video game adaptation afterward.",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 4
+        },
+        {
+          "id": "s47",
+          "title": "Marbles on Stream developer says it won't \"abandon\" AI tools after Twitch boycott and Steam review backlash",
+          "url": "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds",
+          "source": "Eurogamer.net Latest Articles Feed",
+          "date": "2026-12-29T15:52:10+00:00",
+          "summary": "The CEO of Marbles on Stream developer Pixel by Pixel Studios has insisted the studio won't stop using AI tools despite a backlash from players and streamers over the game's use of generative AI. Read more",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 7
+        },
+        {
+          "id": "s48",
+          "title": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else",
+          "url": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
+          "source": "Eurogamer.net Latest Articles Feed",
+          "date": "2026-12-29T15:14:20+00:00",
+          "summary": "An actor who worked on GTA 6 is suing Rockstar Games , claiming the studio used his likeness for the character Boobie Ike, who is credited to a different actor. Read more",
           "also_in": [],
           "n_sources": 1,
           "_score": 1
         },
         {
-          "id": "s22",
-          "title": "One of the Year's Best Indie Games Was Made Largely in 40-Minute Increments",
-          "url": "https://www.polygon.com/titanium-court-ap-thomson-interview/",
-          "source": "Polygon.com",
-          "date": "2026-12-28T20:46:48+00:00",
-          "summary": "Titanium Court developer AP Thomson explains how the quirky indie was built in short spurts that defined its design.",
+          "id": "s49",
+          "title": "Konami wants \"second and third waves\" of Silent Hill games, with more Silent Hill 1 remake news to come",
+          "url": "https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto",
+          "source": "Eurogamer.net Latest Articles Feed",
+          "date": "2026-12-29T14:30:30+00:00",
+          "summary": "Konami has confirmed it hopes to extend its Silent Hill revival with \"second and third waves\" of games. Read more",
           "also_in": [],
           "n_sources": 1,
-          "_score": 3
+          "_score": 4
         },
         {
-          "id": "s29",
+          "id": "s51",
           "title": "PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy",
           "url": "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy",
           "source": "Eurogamer.net Latest Articles Feed",
@@ -347,7 +536,7 @@
           "_score": 4
         },
         {
-          "id": "s30",
+          "id": "s52",
           "title": "Game Freak says Pokémon Winds and Waves development is \"going strong\" as gameplay leaks over Christmas",
           "url": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak",
           "source": "Eurogamer.net Latest Articles Feed",
@@ -358,7 +547,7 @@
           "_score": 6
         },
         {
-          "id": "s32",
+          "id": "s54",
           "title": "My best gaming moment in 2026 was bullying a sweet old man in his home, via Zero Parades: For Dead Spies",
           "url": "https://www.eurogamer.net/zero-parades-for-dead-spies-best-of-2026",
           "source": "Eurogamer.net Latest Articles Feed",
@@ -367,39 +556,6 @@
           "also_in": [],
           "n_sources": 1,
           "_score": 5
-        },
-        {
-          "id": "s53",
-          "title": "Bookends of an Architect’s Life",
-          "url": "https://www.archdaily.com/1190958/bookends-of-an-architects-life",
-          "source": "ArchDaily Global",
-          "date": "2026-12-28T09:05:00+00:00",
-          "summary": "At 90, Austrian architect Carl Pruscha reflects on his life’s work and calls it a failure—a verdict Nipun Prabhakar tests across Nepal and Sri Lanka. Published as No.",
-          "also_in": [],
-          "n_sources": 1,
-          "_score": 1
-        },
-        {
-          "id": "s17",
-          "title": "The Year in Gaming 2026: AI Changes the Game",
-          "url": "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game",
-          "source": "Decrypt",
-          "date": "2026-12-27T18:01:03+00:00",
-          "summary": "From Minecraft mashups to unofficial GTA 6 PC ports, vibe coders used AI to do what publishers wouldn't.",
-          "also_in": [],
-          "n_sources": 1,
-          "_score": 7
-        },
-        {
-          "id": "s33",
-          "title": "I always thought Sekiro would keep the crown, but Onimusha: Way of the Sword's perfect final boss fight will stay with me forever",
-          "url": "https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026",
-          "source": "Eurogamer.net Latest Articles Feed",
-          "date": "2026-12-27T10:00:00+00:00",
-          "summary": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Sherif has perhaps the fight of his life in Onimusha: Way of the Sword. Read more",
-          "also_in": [],
-          "n_sources": 1,
-          "_score": 2
         }
       ]
     },
@@ -407,26 +563,59 @@
       "name": "Markets & Trading",
       "items": [
         {
-          "id": "s20",
-          "title": "Brad Pitt's Return to an Oscar-Winning Role Is the Biggest Movie on Netflix Right Now",
-          "url": "https://www.polygon.com/brad-pitt-cliff-booth-netflix-streaming-success-december-2026/",
-          "source": "Polygon.com",
-          "date": "2026-12-28T23:37:28+00:00",
-          "summary": "The Once Upon a Time in Hollywood follow-up starring Brad Pitt has topped Netflix’s movie chart.",
+          "id": "s17",
+          "title": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
+          "url": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
+          "source": "Decrypt",
+          "date": "2026-12-29T20:08:10+00:00",
+          "summary": "Judge Lorna Schofield stayed the CFTC's approval of never-expiring single-stock futures, finding the agency likely overstepped and that the products are probably SEC-regulated security-based swaps.",
           "also_in": [],
           "n_sources": 1,
           "_score": 4
         },
         {
-          "id": "s18",
-          "title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
-          "url": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
-          "source": "Decrypt",
-          "date": "2026-12-27T15:01:03+00:00",
-          "summary": "Prediction markets hit record volumes in this year, but insider trading scandals piled on regulatory pressure.",
+          "id": "s0",
+          "title": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
+          "url": "https://www.coindesk.com/policy/2026/12/29/judge-blocks-u-s-approval-of-single-stock-bets-on-kalshi-coinbase-and-bitnomial",
+          "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+          "date": "2026-12-29T19:11:41+00:00",
+          "summary": "(no preview available)",
           "also_in": [],
           "n_sources": 1,
-          "_score": 8
+          "_score": 3
+        },
+        {
+          "id": "s40",
+          "title": "Pokémon Go 'New Year's 2027' event and Timed Research guide",
+          "url": "https://www.polygon.com/pokemon-go-new-years-2027-timed-research-aipom-abra-popplio/",
+          "source": "Polygon.com",
+          "date": "2026-12-29T18:58:43+00:00",
+          "summary": "Should you choose Aipom, Abra, or Popplio for the Pokémon Go \"New Year's 2027\" event Timed Research? We detail the rewards in our guide.",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 1
+        },
+        {
+          "id": "s43",
+          "title": "Spider-Man: Brand New Day’s Extended Netflix Cut Gets Mixed Fan Reaction",
+          "url": "https://www.polygon.com/spider-man-brand-new-day-extended-cut-clunky-netflix/",
+          "source": "Polygon.com",
+          "date": "2026-12-29T17:24:55+00:00",
+          "summary": "Spider-Man: Brand New Day’s extended cut just dropped on Netflix today, and fans are mixed.",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 4
+        },
+        {
+          "id": "s5",
+          "title": "U.S. 10-year yield could log its first year-end above 5% since 2001",
+          "url": "https://www.coindesk.com/markets/2026/12/29/u-s-10-year-yield-is-on-track-to-end-the-year-above-5-for-the-first-time-since-2001",
+          "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+          "date": "2026-12-29T06:55:28+00:00",
+          "summary": "(no preview available)",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 3
         }
       ]
     },
@@ -434,40 +623,95 @@
       "name": "Design & Architecture",
       "items": [
         {
-          "id": "s38",
-          "title": "The top 10 UK architecture projects of 2026",
-          "url": "https://www.dezeen.com/2026/12/28/top-uk-architecture-projects-2026-review/",
-          "source": "Dezeen",
-          "date": "2026-12-28T10:00:00+00:00",
-          "summary": "We round up the best buildings completed in the UK in 2026, from a pyramidal boathouse in Scotland to a brick pavilion containing public toilets in London. The post The top 10 UK architecture projects of 2026 appeared first on Dezeen .",
-          "also_in": [],
-          "n_sources": 2,
-          "_score": 4
-        },
-        {
-          "id": "s48",
-          "title": "[Luke Him Sau Educational Foundation] Call for Entries: Green Journey — The 2nd Subtropical Sustainable Design Competition",
-          "url": "https://www.archdaily.com/1190996/luke-him-sau-educational-foundation-call-for-entries-green-journey-the-2nd-subtropical-sustainable-design-competition",
+          "id": "s63",
+          "title": "Teodoro García I / Estudio PB.",
+          "url": "https://www.archdaily.com/1191087/teodoro-garcia-i-estudio-pb",
           "source": "ArchDaily Global",
-          "date": "2026-12-28T09:25:00+00:00",
-          "summary": "The 2nd Subtropical Sustainable Design Competition (SSDC), themed \"Green Journey,\" is officially open for entries. Jointly organized by the School of Architecture at South China University of Technology (SCUT) and the State Key Laboratory of Subtropical Building and Urban Science, and funded by the Luke Him Sau…",
-          "also_in": [],
-          "n_sources": 2,
-          "_score": 9
-        },
-        {
-          "id": "s21",
-          "title": "Indie Studio Pre-Releases Game on Roblox to Stay Ahead of AI Clones",
-          "url": "https://www.polygon.com/draw-a-line-roblox-pre-release-ai-clones/",
-          "source": "Polygon.com",
-          "date": "2026-12-28T23:05:24+00:00",
-          "summary": "To prevent AI clones from popping up before launch, an indie studio has published it on Roblox ahead of release.",
+          "date": "2026-12-29T19:00:00+00:00",
+          "summary": "Chacarita is a neighborhood located in the center of Buenos Aires that, due to its position within the urban grid, is characterized by a mixture and overlapping of uses. Factories and residences, warehouses and theaters, workshops and bars coexist within it.",
           "also_in": [],
           "n_sources": 1,
-          "_score": 4
+          "_score": 3
         },
         {
-          "id": "s42",
+          "id": "s64",
+          "title": "RR House / Fernandes Atem Arquitetos",
+          "url": "https://www.archdaily.com/1191021/rr-house-fernandes-atem-arquitetos",
+          "source": "ArchDaily Global",
+          "date": "2026-12-29T17:00:00+00:00",
+          "summary": "The shape of the site and its topography were decisive in determining the design concept for the RR House. Through an incisive cut at one-third of its depth, we created a plateau on which most of the programmatic needs are set.",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 1
+        },
+        {
+          "id": "s67",
+          "title": "La Memoire Residence / Studio PHH Architects",
+          "url": "https://www.archdaily.com/1036507/la-memoire-residence-studio-phh-architects",
+          "source": "ArchDaily Global",
+          "date": "2026-12-29T12:00:00+00:00",
+          "summary": "Loaded with history and on a fragile but dramatic site, the owner's dream of being stewards of the property while extending and renovating the home quickly became challenging.",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 5
+        },
+        {
+          "id": "s57",
+          "title": "Dusapin & Associés Architectes unites stone farmhouse with oak extension in French countryside",
+          "url": "https://www.dezeen.com/2026/12/29/france-farmhouse-renovation-dusapin-associes-architectes/",
+          "source": "Dezeen",
+          "date": "2026-12-29T11:00:00+00:00",
+          "summary": "French studio Dusapin & Associés Architectes has inserted an oak volume between two perpendicular farmhouse buildings to form this home in the countryside south of Paris.",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 2
+        },
+        {
+          "id": "s69",
+          "title": "Design Research: The Store That Brought Modern Living to American Homes",
+          "url": "https://www.archdaily.com/1190979/design-research-the-store-that-brought-modern-living-to-american-homes",
+          "source": "ArchDaily Global",
+          "date": "2026-12-29T09:05:00+00:00",
+          "summary": "Discover the indelible impact of the groundbreaking store that helped to bring mid-century design to America, through the work of such icons as Alvar Aalto, Marcel Breuer, Charles and Ray Eames, Arne Jacobsen, and Marimekko ‘Without question, D/R was the most influential force in twentieth-century America in creating…",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 10
+        },
+        {
+          "id": "s70",
+          "title": "Bangladesh's Floating Schools: From Prototype to Social Infrastructure",
+          "url": "https://www.archdaily.com/1190532/bangladeshs-floating-schools-from-prototype-to-social-infrastructure",
+          "source": "ArchDaily Global",
+          "date": "2026-12-29T07:30:00+00:00",
+          "summary": "What began as a response to children being unable to reach school during floods has developed into a network of mobile community services.",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 1
+        },
+        {
+          "id": "s58",
+          "title": "Biodesign meets collectible objects in the insect resin lights of Ori Orisun Merhav",
+          "url": "https://www.dezeen.com/2026/12/29/made-by-insects-ori-orisun-merhav/",
+          "source": "Dezeen",
+          "date": "2026-12-29T06:00:00+00:00",
+          "summary": "Insect-made lac polymer is blown, shaped and 3D-printed into intricate layers by designer Ori Orisun Merhav, whose work occupies a rare space between biomaterial experimentation and collectible design.",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 7
+        },
+        {
+          "id": "s73",
+          "title": "Inspire / Agence d’Architecture Bechu & Associés",
+          "url": "https://www.archdaily.com/1190295/inspire-agence-darchitecture-bechu-and-associes",
+          "source": "ArchDaily Global",
+          "date": "2026-12-29T06:00:00+00:00",
+          "summary": "At the entrance to La Défense, INSPIRE replaces a concrete-and-steel tower with a timber-frame office building, opening a new low-carbon path for the business district.",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 3
+        },
+        {
+          "id": "s78",
           "title": "Rodes Urban Technological Park / Ramón Esteve Estudio",
           "url": "https://www.archdaily.com/1191043/rodes-urban-technological-park-ramon-esteve-estudio",
           "source": "ArchDaily Global",
@@ -478,7 +722,7 @@
           "_score": 3
         },
         {
-          "id": "s36",
+          "id": "s59",
           "title": "Pavillon models metal Quebec chalet on memory of destroyed 1970s cottage",
           "url": "https://www.dezeen.com/2026/12/28/pavillon-models-metal-quebec-chalet-on-memory-of-destroyed-1970s-cottage/",
           "source": "Dezeen",
@@ -489,7 +733,7 @@
           "_score": 1
         },
         {
-          "id": "s43",
+          "id": "s79",
           "title": "Block House / mf+arquitetos",
           "url": "https://www.archdaily.com/1190860/block-house-mf-plus-arquitetos",
           "source": "ArchDaily Global",
@@ -500,7 +744,7 @@
           "_score": 2
         },
         {
-          "id": "s44",
+          "id": "s80",
           "title": "Colibrí Naturalistic Garden / Gladiola Estudio de Paisaje",
           "url": "https://www.archdaily.com/1191015/colibri-naturalistic-garden-gladiola-estudio-de-paisaje",
           "source": "ArchDaily Global",
@@ -511,7 +755,7 @@
           "_score": 3
         },
         {
-          "id": "s37",
+          "id": "s60",
           "title": "Folding timber shutters front Cotswolds coach house revamped by Stamp",
           "url": "https://www.dezeen.com/2026/12/28/cotswold-coach-house-stamp/",
           "source": "Dezeen",
@@ -522,7 +766,18 @@
           "_score": 2
         },
         {
-          "id": "s49",
+          "id": "s84",
+          "title": "Call for Entries: The Missing Place Competition",
+          "url": "https://www.archdaily.com/1191004/call-for-entries-the-missing-place-competition",
+          "source": "ArchDaily Global",
+          "date": "2026-12-28T09:35:00+00:00",
+          "summary": "Haske Prize and Let's Talk Design invite entries to The Missing Place, an ideas competition asking: what is your city missing?",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 5
+        },
+        {
+          "id": "s85",
           "title": "Nettle for Us - Call for Submissions",
           "url": "https://www.archdaily.com/1191000/nettle-for-us-call-for-submissions",
           "source": "ArchDaily Global",
@@ -533,40 +788,7 @@
           "_score": 7
         },
         {
-          "id": "s50",
-          "title": "Shizen: Spaces Shaped by Nature in Japan",
-          "url": "https://www.archdaily.com/1190964/shizen-spaces-shaped-by-nature-in-japan",
-          "source": "ArchDaily Global",
-          "date": "2026-12-28T09:20:00+00:00",
-          "summary": "A powerful exploration of the relationship between nature and contemporary Japanese architecture, through the lens of remarkable buildings by Tadao Ando, Sou Fujimoto, Kengo Kuma, nendo, and other architects From architecture to interiors, nature – or shizen – timelessly underpins, informs, and imbues the essence of…",
-          "also_in": [],
-          "n_sources": 1,
-          "_score": 5
-        },
-        {
-          "id": "s51",
-          "title": "Pietro Porcinai: A Modernist Landscape Architect",
-          "url": "https://www.archdaily.com/1190963/pietro-porcinai-a-modernist-landscape-architect",
-          "source": "ArchDaily Global",
-          "date": "2026-12-28T09:15:00+00:00",
-          "summary": "The first comprehensive monograph, created in collaboration with the Porcinai archive, on one of the most influential landscape architects of the twentieth century An unsung Modernist hero, throughout his career, Pietro Porcinai designed a diverse array of projects, from private gardens and public parks to hotels,…",
-          "also_in": [],
-          "n_sources": 1,
-          "_score": 6
-        },
-        {
-          "id": "s54",
-          "title": "Culture, Repair, and Shared Ground: The Best Interviews of 2026",
-          "url": "https://www.archdaily.com/1190522/culture-repair-and-shared-ground-the-best-interviews-of-2026",
-          "source": "ArchDaily Global",
-          "date": "2026-12-28T07:30:00+00:00",
-          "summary": "In 2026, the architectural field has been marked by a dense calendar of events, from the UIA World Congress of Architects in Barcelona to the Sharjah Architecture Triennial , alongside award cycles such as the OBEL Award and the UIA 2030 Award, and the first conversations around the 2027 Venice Architecture Biennale .",
-          "also_in": [],
-          "n_sources": 1,
-          "_score": 4
-        },
-        {
-          "id": "s39",
+          "id": "s62",
           "title": "Heirloom designs Ardan as a workplace robot \"you’ll want to hug\"",
           "url": "https://www.dezeen.com/2026/12/28/heirloom-ardan-workplace-robot/",
           "source": "Dezeen",
@@ -575,61 +797,6 @@
           "also_in": [],
           "n_sources": 1,
           "_score": 6
-        },
-        {
-          "id": "s57",
-          "title": "3.DRITTEL / STEINBAUER architektur+design",
-          "url": "https://www.archdaily.com/1189124/rittel-steinbauer-architektur-plus-design",
-          "source": "ArchDaily Global",
-          "date": "2026-12-28T06:00:00+00:00",
-          "summary": "On a plot of just 400 m², 3.DRITTEL explores how compact urban housing can reconcile affordability, architectural quality, and individual privacy through three townhouses.",
-          "also_in": [],
-          "n_sources": 1,
-          "_score": 3
-        },
-        {
-          "id": "s61",
-          "title": "Bhairav House / Studio Blank Canvas",
-          "url": "https://www.archdaily.com/1190573/bhairav-house-studio-blank-canvas",
-          "source": "ArchDaily Global",
-          "date": "2026-12-28T02:00:00+00:00",
-          "summary": "Architecture and music share one fundamental quality — rhythm. Designed for a family of five on a corner plot in Gandhinagar , Bhairav is an urban oasis that blurs the boundary between inside and outside.",
-          "also_in": [],
-          "n_sources": 1,
-          "_score": 5
-        },
-        {
-          "id": "s63",
-          "title": "Yohaku House / Container Design",
-          "url": "https://www.archdaily.com/1190708/yohaku-house-container-design",
-          "source": "ArchDaily Global",
-          "date": "2026-12-27T21:00:00+00:00",
-          "summary": "In a dense urban neighborhood of Kobe , Japan, this house was conceived as an attempt to create a sense of openness between architecture and the city.",
-          "also_in": [],
-          "n_sources": 1,
-          "_score": 4
-        },
-        {
-          "id": "s64",
-          "title": "Rost House / Cedrus Studio",
-          "url": "https://www.archdaily.com/1190811/rost-house-cedrus-studio",
-          "source": "ArchDaily Global",
-          "date": "2026-12-27T17:00:00+00:00",
-          "summary": "Rising quietly from the foothills of the Alborz Mountains, Rost House transforms a view-constrained suburban plot into an inward-looking sanctuary by turning the sky into its primary landscape and drawing natural light deep into domestic life.",
-          "also_in": [],
-          "n_sources": 1,
-          "_score": 3
-        },
-        {
-          "id": "s40",
-          "title": "Glass bricks filter daylight into London house extension by THISS Studio",
-          "url": "https://www.dezeen.com/2026/12/27/crooks-kitchen-thiss-studio/",
-          "source": "Dezeen",
-          "date": "2026-12-27T11:00:00+00:00",
-          "summary": "London firm THISS Studio has extended a Victorian terrace house in east London, creating a playful kitchen and dining space with a glass-brick facade for a professional chef and his family. The post Glass bricks filter daylight into London house extension by THISS Studio appeared first on Dezeen .",
-          "also_in": [],
-          "n_sources": 1,
-          "_score": 5
         }
       ]
     },
@@ -637,62 +804,150 @@
       "name": "Everything else",
       "items": [
         {
-          "id": "s23",
-          "title": "8 Near-Perfect Thriller Miniseries That Hook You in the First Episode",
-          "url": "https://www.polygon.com/8-near-perfect-thriller-miniseries-instant-hook/",
+          "id": "s37",
+          "title": "5 Hilarious ‘Peanuts’ Comics Starring Snoopy as an Ice Skater",
+          "url": "https://www.polygon.com/5-best-peanuts-snoopy-ice-skating/",
           "source": "Polygon.com",
-          "date": "2026-12-28T20:42:21+00:00",
-          "summary": "Ripley, Sharp Objects, and The Night Of are taut miniseries that understand the gap between show and tell.",
+          "date": "2026-12-30T01:00:21+00:00",
+          "summary": "In Charles Schulz’s Peanuts comics, Snoopy the dog was portrayed as an expert ice-skater. Here are five great examples",
           "also_in": [],
           "n_sources": 1,
           "_score": 0
         },
         {
-          "id": "s24",
-          "title": "One of GTA 6's Best Missions Is Officially Getting Backlash From Doctors IRL",
-          "url": "https://www.polygon.com/gta-6-hospital-violence-acep-letter/",
+          "id": "s38",
+          "title": "Every kid had this experience",
+          "url": "https://www.polygon.com/video/every-kid-had-this-experience/",
           "source": "Polygon.com",
-          "date": "2026-12-28T20:17:52+00:00",
-          "summary": "The American College of Emergency Physicians is urging Rockstar to make GTA 6 hospitals safe zones and support health care workers.",
+          "date": "2026-12-29T21:51:07+00:00",
+          "summary": "Sometimes you just want to be included.",
           "also_in": [],
           "n_sources": 1,
           "_score": 0
         },
         {
-          "id": "s25",
-          "title": "How to hunt animals in GTA 6",
-          "url": "https://www.polygon.com/gta-6-hunting-unlock-sell-how-to/",
-          "source": "Polygon.com",
-          "date": "2026-12-28T19:46:49+00:00",
-          "summary": "Here's how to unlock hunting in GTA 6, how hunting works, and how to sell animals you have hunted to earn money.",
+          "id": "s15",
+          "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
+          "url": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
+          "source": "Decrypt",
+          "date": "2026-12-29T21:36:03+00:00",
+          "summary": "Analytics firm BitOK traced 340 test operations and at least 57 Coinbase accounts behind the Christmas Day exploit. The exchange has not said how much it lost.",
           "also_in": [],
           "n_sources": 1,
           "_score": 0
         },
         {
-          "id": "s27",
-          "title": "Marvel Officially Confirms Where ‘Daredevil: Born Again’ Season 3 Fits Into the MCU Timeline",
-          "url": "https://www.polygon.com/daredevil-born-again-season-3-mcu-timeline-avengers-doomsday/",
+          "id": "s41",
+          "title": "Visionquest Showrunner Says He’s Far From Done With Marvel",
+          "url": "https://www.polygon.com/visionquest-showrunner-teases-more-marvel-projects-terry-matalas/",
           "source": "Polygon.com",
-          "date": "2026-12-28T18:40:59+00:00",
-          "summary": "Polygon has confirmation when Daredevil: Born Again season 3 will take place on the MCU timeline.",
+          "date": "2026-12-29T18:46:58+00:00",
+          "summary": "VisionQuest showrunner Terry Matalas teases more Marvel projects on the horizon in a post-Doomsday MCU",
           "also_in": [],
           "n_sources": 1,
           "_score": 0
         },
         {
-          "id": "s28",
-          "title": "All active Petit Planet codes list",
-          "url": "https://www.polygon.com/petit-planet-codes-list-redeem-how-to/",
+          "id": "s19",
+          "title": "Would You Let an AI Agent Trade Without Asking? One in Eight Brits Say Yes",
+          "url": "https://decrypt.co/385758/fca-uk-adults-ai-agents-invest-without-approving-trade",
+          "source": "Decrypt",
+          "date": "2026-12-29T18:31:02+00:00",
+          "summary": "A Financial Conduct Authority survey shows some Britons are ready to hand AI agents investing decisions, while many expect no protection or don't know what would apply to losses.",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 0
+        },
+        {
+          "id": "s42",
+          "title": "Robert Eggers Reveals the Secret Behind ‘Werwulf’s Brutal Opening Scene",
+          "url": "https://www.polygon.com/werwulf-robert-eggers-aaron-taylor-johnson-transformation/",
           "source": "Polygon.com",
-          "date": "2026-12-28T17:38:40+00:00",
-          "summary": "Petit Planet codes give you free currency like Sea Whistles and Lucasprouts. These are all the active Petit Planet codes and how to redeem them",
+          "date": "2026-12-29T18:00:21+00:00",
+          "summary": "In an interview with Polygon, Werwulf director Robert Eggers talks about Aaron Taylor-John's werewolf transformation and his use of square frames",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 0
+        },
+        {
+          "id": "s44",
+          "title": "Avengers: Doomsday Directors Officially Reveal Secret Wars’ Surprising Genre Twist",
+          "url": "https://www.polygon.com/avengers-doomsday-post-credits-secret-wars-genre-reveal-fantasy-marvel/",
+          "source": "Polygon.com",
+          "date": "2026-12-29T17:17:32+00:00",
+          "summary": "Avengers: Doomsday’s post-credits scene reveals Secret Wars is a high-fantasy film according to the Russo brothers",
           "also_in": [],
           "n_sources": 1,
           "_score": 0
         },
         {
           "id": "s46",
+          "title": "Review: Fox’s ‘Baywatch’ Reboot Is a Glorious Throwback to a Lost Era of Television",
+          "url": "https://www.polygon.com/baywatch-2027-fox-review-stephen-amell/",
+          "source": "Polygon.com",
+          "date": "2026-12-29T17:00:21+00:00",
+          "summary": "Stephen Amell leads Fox's Baywatch revival, an entertainingly cheesy procedural that finds charm in its simplicity and sincerity.",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 0
+        },
+        {
+          "id": "s1",
+          "title": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
+          "url": "https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers",
+          "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+          "date": "2026-12-29T15:36:05+00:00",
+          "summary": "(no preview available)",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 0
+        },
+        {
+          "id": "s65",
+          "title": "Intervention in the Palace of the Dukes of San Carlos / Bulnes + Elliott Arquitectos",
+          "url": "https://www.archdaily.com/1191081/intervention-in-the-palace-of-the-dukes-of-san-carlos-bulnes-plus-elliott-arquitectos",
+          "source": "ArchDaily Global",
+          "date": "2026-12-29T15:00:00+00:00",
+          "summary": "The Palace of the Dukes of San Carlos is located in the historic center of the municipality of Trujillo (Cáceres). As is common in other palaces in Trujillo, it is organized around a large, almost square colonnaded courtyard, whose galleries provide access to the various rooms.",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 0
+        },
+        {
+          "id": "s66",
+          "title": "Hotel Palácio da Anunciada / Fragmentos",
+          "url": "https://www.archdaily.com/1191035/hotel-palacio-da-anunciada-fragmentos",
+          "source": "ArchDaily Global",
+          "date": "2026-12-29T13:00:00+00:00",
+          "summary": "On Rua das Portas de Santo Antão in central Lisbon, an eighteenth-century palace and its nineteenth-century Pombaline neighbor, the Prédio Nobre, have been joined and converted into an 83-room five-star hotel after decades in which both buildings had fallen into serious abandonment.",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 0
+        },
+        {
+          "id": "s71",
+          "title": "Columbarium and Burial Meadow in Prague - Hostivař / Bakyta architekti + Fertyk",
+          "url": "https://www.archdaily.com/1190950/columbarium-and-burial-meadow-in-prague-hostivar-bakyta-architekti-plus-fertyk",
+          "source": "ArchDaily Global",
+          "date": "2026-12-29T07:00:00+00:00",
+          "summary": "The extension completes the cemetery from the south. It includes an entrance area, a warehouse, a columbarium and a burial meadow.",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 0
+        },
+        {
+          "id": "s75",
+          "title": "House in Oshima / Tato Architects",
+          "url": "https://www.archdaily.com/1190706/house-in-oshima-tato-architects",
+          "source": "ArchDaily Global",
+          "date": "2026-12-29T03:00:00+00:00",
+          "summary": "On an island in Japan's Seto Inland Sea, a timber house for a family of five steps gently upward around a courtyard. Rooms arranged in a checkerboard pattern rise 680 mm at a time and are linked by glazed triangular staircases, connecting the intimate scale of a garden with the wider landscape beyond the site.",
+          "also_in": [],
+          "n_sources": 1,
+          "_score": 0
+        },
+        {
+          "id": "s82",
           "title": "Highbank Residence / Bohlin Cywinski Jackson",
           "url": "https://www.archdaily.com/1190981/highbank-residence-bohlin-cywinski-jackson",
           "source": "ArchDaily Global",
@@ -703,7 +958,7 @@
           "_score": 0
         },
         {
-          "id": "s5",
+          "id": "s13",
           "title": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
           "url": "https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem",
           "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
@@ -714,34 +969,12 @@
           "_score": 0
         },
         {
-          "id": "s34",
+          "id": "s55",
           "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
           "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
           "source": "Economy",
           "date": "2026-12-28T03:51:54+00:00",
           "summary": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
-          "also_in": [],
-          "n_sources": 1,
-          "_score": 0
-        },
-        {
-          "id": "s35",
-          "title": "Japan’s megabanks are betting billions on India’s credit boom",
-          "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-          "source": "Economy",
-          "date": "2026-12-28T02:01:54+00:00",
-          "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
-          "also_in": [],
-          "n_sources": 1,
-          "_score": 0
-        },
-        {
-          "id": "s62",
-          "title": "House of Fictional Mountain / Chaoffice",
-          "url": "https://www.archdaily.com/1190896/house-of-fictional-mountain-chaoffice",
-          "source": "ArchDaily Global",
-          "date": "2026-12-28T00:00:00+00:00",
-          "summary": "The future inhabitant in the House of Fictional Mountain is a typical urban migrant. In our first meeting, she spoke of her deep affection for the mountains, the Jiudu River, woods and farmland. Her attitude toward basic living was understated, saying that one single spacious room would meet most of her needs.",
           "also_in": [],
           "n_sources": 1,
           "_score": 0
